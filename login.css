@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#log{
+    position: relative;
+    border: 2px solid gray;
+    width: 450px;
+    height: 500px;
+    margin: 50px auto;
+    padding: 25px 20px;
+    border-radius: 20px;
+    
+   
+}
+#log img{
+    position: absolute;
+    right: 35px;
+    top: 30px;
+}
+#pp{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(43, 42, 42, 0.911);
+    margin-left: 440px;
+    margin-top: -20px;
+    
+}
+#go{
+    font-size: 40px;
+    margin-top: 50px;
+    
+}
+#good{
+    font-size: large;
+    margin-top: 15px;
+    
+}
+#good a{
+    color: orangered;
+}
+#lhr{
+    width: 60px;
+    color: black;
+    
+}
+#phn{
+    width: 425px;
+    height: 40px;
+    border: 1px solid gray;
+    margin-top: 20px;
+    padding-left: 15px;
+}
+#sub{
+    width: 442px;
+    height: 44px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: black;
+}

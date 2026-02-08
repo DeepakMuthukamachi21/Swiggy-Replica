@@ -1,0 +1,190 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#main{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    /* background-color: aqua ; */
+    height: 80px;
+    box-shadow: 1px 0px 15px gray;
+}
+#ng{
+    display: flex;
+}
+#ng img{
+    position: absolute;
+    top: -19px;
+    transition-duration: 1s;
+    margin: 28px;
+    
+}
+#ng img:hover{
+    transform: scale(1.1);
+}
+#ng a{
+    color: black;
+    font-size: 25px;
+    margin-top: -5px;
+}
+#ng p{
+    margin: 23px 100px;
+    font-size: 20px;
+    
+}
+
+ul{
+    display: inline-flex;
+    margin: 25px;
+    
+}
+ul a{
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    margin-right: 50px;
+    font-size: 20px;
+}
+li:hover{
+    color: orangered;
+}
+#bgg{
+    background-color: rgba(83, 83, 83, 0.158);
+    padding: 50px;
+    display: flex;
+}
+#content1{
+    padding: 20px;
+    background-color: white;
+    width: 700px;
+    height: 150px;
+    margin: 0px 75px;
+    position: relative;
+    border-radius: 10px;
+    
+}
+#content1 p{
+    color: gray;
+    font-size: 18px;
+}
+#a1{
+    border: 1px solid green;
+    padding: 5px 20px;
+    text-align: center;
+    width: 140px;
+    margin: 25px 0px;
+}
+#a2{
+    background-color: green;
+    border: 1px solid green;
+    padding: 5px 20px;
+    text-align: center;
+    width: 140px;
+    position: absolute;
+    top: 93px;
+    left: 225px;
+}
+#content1 img{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+.content2{
+    padding: 20px;
+    background-color: white;
+    width: 700px;
+    height: 175px;
+    margin: 20px 75px;
+    position: relative;
+    border-radius: 10px;
+}
+.content2 h2{
+    color: rgb(70, 70, 70);
+    margin: 0px 0px 10px;
+}
+.content2 input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    margin: 5px 0px;
+}
+.content2 label{
+    color: rgb(46, 46, 46);
+    font-size: 20px;
+}
+.content2 img{
+    position: absolute;
+    top: 40px;
+    right: 15px;
+}
+#cp{
+    padding: 15px;
+    text-align: center;
+    background-color: green;
+    margin: 20px 0px;
+    border-radius: 15px;
+    width: 150px;
+}
+#cp a{
+    color: white;
+    font-weight: 600;
+}
+#bill{
+    width: 350px;
+    height: 375px;
+    padding: 25px;
+    background-color: white;
+    position: relative;
+    margin: 0px -25px;
+    border-radius: 15px;
+}
+#c1{
+    margin: 10px 100px 0px;
+}
+#c2{
+    margin: 0px 100px;
+    color: rgb(66, 66, 66);
+    font-size: 18px;
+}
+#c3{
+    color: black;
+    margin: 10px 100px;
+    width: 50px;
+    font-weight: bolder;
+}
+#c4{
+    position: absolute;
+}
+#c5{
+    margin: 2px 30px;
+}
+#ic{
+    position: absolute;
+}
+#c6{
+    margin: 10px 0px;
+    color: rgb(66, 66, 66);
+    font-size: 18px;
+}
+#c7{
+    margin: 10px 0px 15px;
+    color: rgb(66, 66, 66);
+    font-size: 18px;
+}
+#c8{
+    margin: 15px 0px;
+    color: rgb(66, 66, 66);
+    font-size: 18px;
+}
+#c9{
+    margin: 15px 0px;
+    font-size: 18px;
+}
+#c10{
+    margin: 15px 0px 25px;
+}

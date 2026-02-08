@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Swiggy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=0.1">
+    <link rel="stylesheet" href="home.css">
+    <link rel="icon" href="IMAGES/swiggy.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div id="bg"> <!-- main bg of the top part -->
+        <div id="homebg"> <!-- container for the Navigation  -->
+            <a href="index.html"><img src="IMAGES/Swiggy-Logo.webp" alt=""></a>
+            <nav> <!-- Top Navigation bar -->
+                <ul>
+                    <li style=" margin-right: -25px;" class="l"><a href="swiggy corporate.html">Swiggy Corporate</a>
+                    </li>
+                    <li class="l"><a href="partner.html">Partner with us</a></li>
+                    <li class="l" id="app"><a style="color: white;" href="#install">Get the App</a></li>
+                    <li class="l" id="Sign" onclick="login()"><a>Sign in</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <script>
+            function login(){
+            document.getElementById("log").style.display="block"
+            }
+
+            function hide(){
+                document.getElementById("log").style.display="none";
+            }
+
+        </script>
+
+        <div id="log">
+            <p onclick="hide()" id="pp">x</p>
+            <p id="go">Login</p>
+            <p id="good">or <a href="">create an account</a></p>
+            <hr id="lhr">
+            <img src="IMAGES/login-image.avif" alt="" width="150px" height="150px">
+            <input id="phn" type="text" placeholder="Phone Number"><br>
+            <a href="index.html"><button id="sub">Login</button></a>
+            <p>By clicking on Login, I accept the <a href="https://www.swiggy.com/terms-and-conditions"><b
+                        id="aja">Terms &
+                        Conditions & Privacy Policy</b></a></p>
+        </div>
+
+
+
+        <h1 id="TL">Order food & groceries. Discover<br> best restaurants. Swiggy it!</h1> <!-- Center heading -->
+        <div id="search"> <!-- center search bars -->
+            <!-- <select name="" id="loc">
+                <option>Enter your location</option>
+                <option>Use your current loction</option>
+            </select> -->
+            <input id="loc" type="text" placeholder="Enter your Location">
+            <a href="search.html"><input id="sea" type="text" placeholder="Search for restaurant, item or more"></a>
+        </div>
+
+        <div id="main2">
+            <!-- <a href=""><img src="IMAGES/food.1.avif" alt="" width="300px" height="300px"></a>
+            <a href=""><img src="IMAGES/insta.1.avif" alt="" width="300px" height="300px"></a>
+            <a href=""><img src="IMAGES/dine.1.avif." alt="" width="300px" height="300px"></a> -->
+            <!--container for food from swiggy -->
+            <a class="ff" href="FOOD DELIVERY.html">
+                <div id="food">
+                    <h1 class="fh">FOOD DELIVERY</h1>
+                    <h2 class="hh">FROM RESTAURANSTS</h2>
+                    <h3 class="hf">UPTO 60% OFF</h3>
+                    <img class="if" src="IMAGES/arrow.png" alt="">
+                    <img id="ig1" class="ii" src="IMAGES/break.png" alt="">
+                </div>
+            </a>
+            <!-- container for instamart in swiggy  -->
+            <a class="ff" href="instamart.html">
+                <div id="insta">
+                    <h1 class="fh">INSTAMART</h1>
+                    <h2 class="hh">INSTANT GROCERY</h2>
+                    <h3 class="hf">UPTO 60% OFF</h3>
+                    <img class="if" src="IMAGES/arrow.png" alt="">
+                    <img id="ig2" class="ii" src="IMAGES/basket.png" alt="">
+                </div>
+            </a>
+            <!-- container for booking restaurant in swiggy  -->
+            <a class="ff" href="Dinein.html">
+                <div id="rest">
+                    <h1 class="fh">DINEOUT</h1>
+                    <h2 class="hh">EAT OUT & SAVE MORE</h2>
+                    <h3 class="hf">UPTO 60% OFF</h3>
+                    <img class="if" src="IMAGES/arrow.png" alt="">
+                    <img id="ij" src="IMAGES/plate.png" alt="">
+                </div>
+            </a>
+        </div>
+    </div>
+
+
+    <!-- order ou best options full 24 containers -->
+    <h1 id="oh">Order our best food options</h1>
+    <!-- each class is for the food options  -->
+    <div id="optmain">
+        <a href="briyani.html">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/briyani.jif" alt="">
+                <h3 class="ha">Briyani</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/south indian.png" alt="">
+                <h3 class="ha">South Indian</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/north indian" alt="">
+                <h3 class="ha">North Indian</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/chinese" alt="">
+                <h3 class="ha">Chinese</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/cake.png" alt="">
+                <h3 class="ha">Cake</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/pure veg.png" alt="">
+                <h3 class="ha">Pure Veg</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/burger.webp" alt="">
+                <h3 class="ha">Burger</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/pizza.png" alt="">
+                <h3 class="ha">Pizza</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/wrap.png" alt="">
+                <h3 class="ha">Rolls</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/shawrma.png" alt="">
+                <h3 class="ha">Shawarma</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/salad.webp" alt="">
+                <h3 class="ha">Salad</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/pastry.png" alt="">
+                <h3 class="ha">Pastry</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/pasta.webp" alt="">
+                <h3 class="ha">Pasta</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/shake.png" alt="">
+                <h3 class="ha">Shake</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/parata.png" alt="">
+                <h3 class="ha">Paratto</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/noodles.webp" alt="">
+                <h3 class="ha">Noodles</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/paratha.jpg" alt="">
+                <h3 class="ha">Paratha</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/dosa.png" alt="">
+                <h3 class="ha">Dosa</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/ice cream.png" alt="">
+                <h3 class="ha">Ice Cream</h3>
+            </div>
+        </a>
+        <a href="">
+            <div class="opts">
+                <img class="ig3" src="IMAGES/idly.png" alt="">
+                <h3 class="ha">Idly</h3>
+            </div>
+        </a>
+    </div>
+
+    <h1 id="m3h">Shop groceries at Instamart</h1>
+    <div id="main3">
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/vegitables.png" alt="">
+                <h1>Fresh vegitables</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/fruits.webp" alt="">
+                <h1>Fresh Fruits</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/dairy.png" alt="">
+                <h1>Draiy, Bread and eggs</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/rice.png" alt="">
+                <h1>Rice, Atta and dalls</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/dry fruits.png" alt="">
+                <h1>Masalas and Dry fruits</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/oil.jpg" alt="">
+                <h1>Oil and Ghee</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/chips.png" alt="">
+                <h1>Munchies</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/chocalate.png" alt="">
+                <h1>Sweet tooth</h1>
+            </div>
+        </a>
+        <!-- <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/vegitables.png" alt="">
+                <h1>Fresh vegitables</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/vegitables.png" alt="">
+                <h1>Fresh vegitables</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/vegitables.png" alt="">
+                <h1>Fresh vegitables</h1>
+            </div>
+        </a>
+        <a href="">
+            <div class="in">
+                <img class="ig4" src="IMAGES/vegitables.png" alt="">
+                <h1>Fresh vegitables</h1>
+            </div>
+        </a> -->
+    </div>
+
+    <h1 id="hg">Discover best restaurants on Dineout</h1>
+
+    <div id="main4">
+        <a href="">
+            <div class="hot">
+                <div class="ds"></div>
+                <h1 class="hoth">The Patiala House</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.1</h1>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">North Indian • Chinese </p>
+                    <p class="hotp">₹600 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">Chepet, Chennai</p>
+                    <p class="hotp1">5.1 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p>
+                    <p>+1more</p>
+                </div>
+
+                <p class="hotp3">Up to 10% off with bank offers</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="hot">
+                <div class="dk"></div>
+                <h1 class="hoth">Mathysa Egmore</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.3</h1>
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">South Indian • North Indian</p>
+                    <p class="hotp">₹800 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">Egmore, Chennai</p>
+                    <p class="hotp1">4 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p>
+                    <p>+3more</p>
+                </div>
+                <p class="hotp3">Get extra 10% off using BFAST100</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="hot">
+                <div class="dq"></div>
+                <h1 class="hoth">Lord of Drinks</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.2</h1>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">Continental • North Indian</p>
+                    <p class="hotp">₹2500 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">The Belstead, Nungambakkam, Chennai</p>
+                    <p class="hotp1">6.6 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p>
+                    <p>+2more</p>
+                </div>
+
+                <p class="hotp3">Up to 10% off with bank offers</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="hot">
+                <div class="dd"></div>
+                <h1 class="hoth">Toscano</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.4</h1>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">Italian • Beverages</p>
+                    <p class="hotp">₹1400 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">Nungambakkam, Chennai</p>
+                    <p class="hotp1">6.1 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p>
+                    <p>+3more</p>
+                </div>
+
+                <p class="hotp3">Up to 10% off with bank offers</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="hot">
+                <div class="ds"></div>
+                <h1 class="hoth">Palmshore</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.4</h1>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">North Indian • Chinese</p>
+                    <p class="hotp">₹1600 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">Egmore, Chennai</p>
+                    <p class="hotp1">3.5 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p>
+                    <p>+2more</p>
+                </div>
+
+                <p class="hotp3">Up to 15% off with bank offers</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="hot">
+                <div class="dk"></div>
+                <h1 class="hoth">Eternal Veg Fine Dine</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.0</h1>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">Continental • South Indian</p>
+                    <p class="hotp">₹1100 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">Nungambakkam, Chennai</p>
+                    <p class="hotp1">6.1 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 15% off on pre-booking </p>
+                    <p>+4more</p>
+                </div>
+
+                <p class="hotp3">Up to 10% off with bank offers</p>
+            </div>
+        </a>
+        <a href="">
+            <div class="hot">
+                <div class="dq"></div>
+                <h1 class="hoth">The Cascade</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.3</h1>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp">Chinese • Asian</p>
+                    <p class="hotp">₹900 for two</p>
+                </div>
+
+                <div style="display: flex; justify-content: space-between;">
+                    <p class="hotp1">Platinum Towers, Nungambakkam</p>
+                    <p class="hotp1">6.6 km</p>
+                </div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st">
+                    <p><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p>
+                    <p>+4more</p>
+                </div>
+
+                <p class="hotp3">Up to 25% off with bank offers</p>
+            </div>
+        </a>
+        <!--<a href="">
+            <div class="hot">
+                <div class="ds"></div>
+                <h1 class="hoth">The Patiala House</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.1</h1>
+
+                <div style="display: flex; justify-content: space-between;"><p class="hotp">North Indian • Chinese </p>
+                <p class="hotp">₹600 for two</p></div>
+
+                <div style="display: flex; justify-content: space-between;"><p class="hotp1">Chepet, Chennai</p> <p class="hotp1">5.1 km</p></div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st"><p ><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p> <p>+1more</p></div>
+               
+                <p class="hotp3">Up to 10% off with bank offers</p>
+            </div>
+        </a> 
+        <a href="">
+            <div class="hot">
+                <div class="ds"></div>
+                <h1 class="hoth">The Patiala House</h1>
+                <h1 class="hoti"><i id="ion" class="fa-regular fa-star"></i>4.1</h1>
+
+                <div style="display: flex; justify-content: space-between;"><p class="hotp">North Indian • Chinese </p>
+                <p class="hotp">₹600 for two</p></div>
+
+                <div style="display: flex; justify-content: space-between;"><p class="hotp1">Chepet, Chennai</p> <p class="hotp1">5.1 km</p></div>
+
+                <p class="hotp2"><i class="fa-regular fa-square-check"></i>Table booking</p>
+
+                <div class="st"><p ><i class="fa-solid fa-percent"></i> Flat 10% off on pre-booking </p> <p>+1more</p></div>
+               
+                <p class="hotp3">Up to 10% off with bank offers</p>
+            </div>
+        </a> -->
+    </div>
+
+    <div id="install">
+        <img src="IMAGES/app install.avif" alt="" width="100%">
+    </div>
+
+    <h1 class="ht">Cities with food delivery</h1>
+
+    <div class="main5">
+        <a href="">
+            <div class="city">
+                <p><strong>Order food online in Bangalore</strong></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><strong>Order food online in Gurgaon</strong></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><strong>Order food online in Hyderabad</strong></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Delhi</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Mumbai</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Pune</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Kolkata</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Chennai</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Ahmedabad</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Chandigarh</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Jaipur</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p class="seemore"><b>See More<i class="fa-solid fa-angle-down"></i></b></p>
+            </div>
+        </a>
+    </div>
+
+    <h1 class="ht">Cities with grocery delivery</h1>
+
+    <div class="main5">
+        <a href="">
+            <div class="city">
+                <p><strong>Order food online in Bangalore</strong></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><strong>Order food online in Gurgaon</strong></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><strong>Order food online in Hyderabad</strong></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Delhi</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Mumbai</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Pune</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Kolkata</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Chennai</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Ahmedabad</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Chandigarh</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p><b>Order food online in Jaipur</b></p>
+            </div>
+        </a>
+        <a href="">
+            <div class="city">
+                <p class="seemore"><b>See More<i class="fa-solid fa-angle-down"></i></b></p>
+            </div>
+        </a>
+    </div>
+
+    <div id="main6">
+        <div id="ftig">
+            <img id="ig5" src="IMAGES/Swiggy-Logo.webp" alt="">
+            <p>© 2025 Swiggy Limited</p>
+        </div>
+        <div class="ft">
+            <h3>Company</h3>
+            <a href="">
+                <p>About us</p>
+            </a>
+            <a href="swiggy corporate.html">
+                <p>Swiggy Corporate</p>
+            </a>
+            <a href="">
+                <p>Careers</p>
+            </a>
+            <a href="">
+                <p>Team</p>
+            </a>
+            <a href="">
+                <p>Swiggy One</p>
+            </a>
+            <a href="instamart.html">
+                <p>Swiggy Instamart</p>
+            </a>
+            <a href="Dinein.html">
+                <p>Swiggy Dineout</p>
+            </a>
+            <a href="">
+                <p>Minis</p>
+            </a>
+            <a href="">
+                <p>Pyng</p>
+            </a>
+        </div>
+        <div class="ft">
+            <h3>Contact us</h3>
+            <a href="">
+                <p>Help & Support</p>
+            </a>
+            <a href="partner.html">
+                <p>Partner with us</p>
+            </a>
+            <a href="">
+                <p>Ride with us</p>
+            </a>
+            <br><br>
+            <h3>Legal</h3>
+            <a href="https://www.swiggy.com/terms-and-conditions">
+                <p>Terms & Conditions</p>
+            </a>
+            <a href="">
+                <p>Cookie Policy</p>
+            </a>
+            <a href="">
+                <p>Privacy Policy</p>
+            </a>
+        </div>
+        <div class="ft">
+            <h3>Available in:</h3>
+            <a href="">
+                <p>bangalore</p>
+            </a>
+            <a href="">
+                <p>gurgaon</p>
+            </a>
+            <a href="">
+                <p>hyderabad</p>
+            </a>
+            <a href="">
+                <p>delhi</p>
+            </a>
+            <a href="">
+                <p>mumbai</p>
+            </a>
+            <a href="">
+                <p>pune</p>
+            </a>
+        </div>
+        <div class="ft">
+            <h3>Life at Swiggy</h3>
+            <a href="">
+                <p>Explore with Swiggy</p>
+            </a>
+            <a href="">
+                <p>Swiggy News</p>
+            </a>
+            <a href="">
+                <p>Snackables</p>
+            </a>
+            <br><br><br>
+            <h3>Social Links</h3>
+            <p><a href="https://www.linkedin.com/company/swiggy-in/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/swiggyindia/?hl=en" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.instagram.com/swiggyindia/?hl=en" target="_blank"><i
+                        class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://in.pinterest.com/swiggyindia/" target="_blank"><i
+                        class="fa-brands fa-pinterest"></i></a>
+                <a href="https://x.com/Swiggy?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank"><i
+                        class="fa-brands fa-twitter"></i>
+            </p></a>
+        </div>
+
+    </div>
+    <hr>
+    <div id="main7">
+        <h1 id="ho">For better experience, download the Swiggy app now</h1>
+        <div id="fot">
+            <a href="https://apps.apple.com/in/app/swiggy-food-instamart-dineout/id989540920" target="_blank"><img
+                    src="IMAGES/appstore.jpeg" alt=""></a>
+            <a href="https://play.google.com/store/apps/details?id=in.swiggy.android&referrer=utm_source%3Dswiggy%26utm_medium%3Dheader"
+                target="_blank"><img src="IMAGES/playstore.jpeg" alt=""></a>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

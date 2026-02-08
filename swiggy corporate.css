@@ -1,0 +1,340 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+ul{
+    margin: 25px -20px;
+}
+li{
+    display: inline;
+    margin: 10px;
+    font-size: 19px;
+    font-weight: bold;
+    color: rgba(43, 42, 42, 0.911);
+}
+#nav{
+    display: flex;
+    width: 100%;
+    height: 90px;
+    box-shadow: 0px 1px 10px gray;
+    position: fixed;
+    background-color: white;
+    z-index: 1;
+    
+}
+#nav img{
+    margin: 10px 50px;
+}
+#main{
+    background-image: url(IMAGES/bg\ original.jpeg);
+    top: 90px;
+    background-repeat: no-repeat;
+    background-size: 100% 625px;
+    height: 625px;
+    opacity: 0.9; 
+    text-align: center;
+    position: relative;
+}
+#swig{
+    position: absolute;
+    left: 625px;
+    top: 375px;
+}
+#dine{
+    position: absolute;
+    left: 300px;
+    top: 375px;
+}
+#food{
+    position: absolute;
+    left: 400px;
+    top: 150px;
+}
+#insta{
+    position: absolute;
+    right: 400px;
+    top: 150px;
+}
+#scene{
+    position: absolute;
+    right: 300px;
+    top: 375px;
+}
+#main h1{
+    font-size: 45px;
+    text-shadow: 2px  black;
+    padding: 25px 10px;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#main p{
+    font-size: 26px;
+    color: rgba(43, 42, 42, 0.911);
+    margin: -15px 50px;
+}
+
+#hea{
+    margin: 150px 350px;
+    text-align: center;
+    display: flex;
+}
+#li{
+    font-size: 40px;
+    font-weight: bolder;
+    color: rgba(43, 42, 42, 0.911);
+    
+}
+.line{
+    width: 40px;
+    height: 2px;
+    background: orangered;
+    margin: 23px 5px; 
+}
+
+#vdo{
+    margin: -100px 250px;
+    width: 850px;
+    height: 475px;
+    border-radius: 50px;
+    background-color: black;
+    
+}
+#head{
+    margin: 125px 449px;
+    text-align: center;
+    display: flex;
+}
+#main1{
+    display: flex;
+    margin: -45px 15px 80px;
+}
+#main1 img:hover{
+    transform: scale(0.9);
+}
+#hang{
+    width: 450px;
+}
+#hang a{
+    font-size: 25px;
+    color: rgba(43, 42, 42, 0.911);
+}
+#hang a:hover{
+    color: orangered;
+}
+#hang hr{
+    margin: 50px 0px;
+}
+#ph{
+    font-size: 23px;
+    color: rgba(43, 42, 42, 0.911);
+    margin: 100px 65px;
+}
+#head1{
+    margin: 80px 440px;
+    text-align: center;
+    display: flex;
+}
+#lid{
+    font-size: 35px;
+    font-weight: bolder;
+    width: 550px;
+    color: rgba(43, 42, 42, 0.911);
+}
+.lin{
+    width: 48px;
+    height: 2px;
+    background: orangered;
+    margin: 18px 15px; 
+}
+#main2{
+    display: flex;
+    justify-content: space-between;
+    margin: -30px 15px;
+}
+#main2 p{
+    font-size: 23px;
+    color: rgba(43, 42, 42, 0.911);
+    width: 615px;
+    margin: 125px 15px;
+    font-weight: 400;
+}
+#main2 img{
+    border: 1px solid gray;
+    border-radius: 15px;
+    background-color: white;
+}
+#number{
+    display: flex;
+    height: 125px;
+    /* margin-top: 50px; */
+    margin: 50px 55px;
+}
+.num{
+    margin: 28px 75px;
+}
+.num h1{
+    color: green;
+    font-size: 38px;
+    text-shadow: 1px 0px green;
+}
+.num p{
+    font-size: 21px;
+    font-weight: 400;
+    color: rgba(43, 42, 42, 0.911);
+}
+#head2{
+    color: rgb(43, 42, 42);
+    font-weight: bolder;
+    font-size: 22px;
+    margin: 0px 25px -45px;
+}
+.hr1{
+    margin: 50px 25px;
+}
+#han a{
+    border-radius: 30px;
+    padding: 15px 35px;
+    /* margin: 20px 10px; */
+    font-size: 23px;
+    font-weight: bold;
+}
+#a1{
+    color: white;
+    background-color: orangered;
+    margin: 10px 10px 50px 25px;
+}
+#a2{
+    color: rgba(43, 42, 42, 0.911);
+    border: 1px solid gray;
+    margin-left: px;
+}
+#main3{
+    display: flex;
+    margin: 25px 75px;
+    gap: 30px;
+    overflow: hidden;
+}
+.cont{
+    width: 330px;
+    height: 425px;
+    /* background-color: aqua; */
+    position: relative;
+}
+.cont h3{
+    margin: 10px 0px 0px;
+    font-size: 25px;
+    color: rgb(43, 42, 42);
+}
+.cont p{
+    font-size: 22px;
+    width: 225px;
+    color: rgba(43, 42, 42, 0.911);
+}
+.ic{
+    position: absolute;
+    right: 5px;
+    top: 350px;
+}
+#app{
+    width: 100%;
+}
+#head3{
+    margin: 80px 420px;
+    text-align: center;
+    display: flex;
+}
+#car{
+    display: flex;
+    margin: -40px 50px 50px;
+}
+#car p{
+    width: 550px;
+    font-size: 20px;
+    padding: 20px;
+    color: rgba(43, 42, 42, 0.911);
+    font-weight: bold;
+}
+#car button{
+    margin: 15px;
+    padding: 10px 25px;
+    font-size: 20px;
+    border-radius: 15px;
+    color: white;
+    background-color: orangered;
+    border: none;
+    cursor: pointer;
+}
+#bgi{
+    width: 650px;
+    height: 450px;
+    border-radius: 50px;
+    overflow: hidden;
+    
+}
+#bgimg{
+    background-image: url(IMAGES/group-meet.webp);
+    background-size: cover;
+    border-radius: 50px;
+    width: 650px;
+    height: 450px;
+}
+#bgimg:hover{
+    transform: scale(1.1);
+}
+#main6{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.ft{
+    margin-top: 70px;
+    margin-bottom: 100px;
+    margin-right: 100px;
+    line-height: 40px;
+    font-weight: bold;
+    font-size: larger;
+    color: rgba(43, 42, 42, 0.911);
+}
+#ftig{
+    position: relative;
+}
+#ftig p{
+    position: absolute;
+    top: 100px;
+    left: 50px;
+}
+.ft h3{
+    color: black;
+}
+.ft a{
+    color: rgba(43, 42, 42, 0.911);
+}
+#main7{
+    background-color: aliceblue;
+    padding: 50px 100px;
+    display: flex;
+    font-size: 13px;
+}
+#fot{
+    display: flex;
+    column-gap: 20px;
+    margin-left: 25px;
+}
+#fot img{
+    border-radius: 15px;
+    transition-duration: 1s;
+}
+#ho{
+    margin-top: 23px;
+    color: rgba(43, 42, 42, 0.911);
+}
+#fot img:hover{
+    transform: scale(1.1);
+}
+
+/* sigin css design */

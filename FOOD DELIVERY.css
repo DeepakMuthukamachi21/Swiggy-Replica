@@ -1,0 +1,244 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#main{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    /* background-color: aqua ; */
+    height: 80px;
+    box-shadow: 1px 0px 15px gray;
+}
+#ng{
+    display: flex;
+}
+#ng img{
+    position: absolute;
+    top: -19px;
+    transition-duration: 1s;
+    margin: 28px;
+    
+}
+#ng img:hover{
+    transform: scale(1.1);
+}
+#ng a{
+    color: black;
+    font-size: 25px;
+    margin-top: -5px;
+}
+#ng p{
+    margin: 25px 100px;
+    
+}
+#ng p:hover{
+    color: orangered;
+}
+ul{
+    display: inline-flex;
+    margin: 25px;
+    
+}
+ul a{
+    text-decoration: none;
+    list-style: none;
+    color: black;
+    margin-right: 30px;
+    font-size: 20px;
+}
+li:hover{
+    color: orangered;
+}
+#optmain{
+    display: flex;
+    column-gap: 30px;
+    margin: 5px 150px 50px;
+    overflow-x: scroll;
+    
+    transition-duration: 2s;
+}
+/* each container design  */
+.opts{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 150px;
+    height: 200px;
+    
+}
+#optmain a{
+    text-decoration: none;
+    color: rgba(43, 42, 42, 0.911);
+}
+/* hover effect for the food options */
+#optmain a :hover{
+    transform: scale(0.9);
+}
+#hh{
+    margin-left: 150px;
+    padding-top: 25px;
+}
+hr{
+    margin: 50px 125px;
+}
+.ht{
+    margin: 25px 150px;
+}
+#main1{
+    margin: 25px 150px;
+    display: flex;
+    overflow-x: scroll;
+    column-gap: 20px;
+}
+.content img{
+    border-radius: 20px;
+}
+.content{
+    position: relative;
+    width: 300px;
+    height: 275px;
+    line-height: 20px;
+}
+.content h2{
+    color: white;
+    position: absolute;
+    top: 125px;
+    left: 10px;
+    text-shadow: 1px 1px grey;
+}
+.content h3{
+    font-size: 22px;
+    margin: 5px 10px;
+}
+.content p{
+    color: rgba(43, 42, 42, 0.911);
+    font-size: 19px;
+    margin-left: 10px;
+}
+#bt{
+    border: 1px solid gray;
+    width: 125px;
+    height: 40px;
+    margin: -10px 150px 25px 150px;
+    text-align: center;
+    border-radius: 15px;
+    color: rgba(43, 42, 42, 0.911);
+    background-color: transparent;
+    cursor: pointer;
+}
+#main2{
+     display: flex;
+     flex-wrap: wrap;
+     column-gap: 15px;
+     row-gap: 30px;
+     margin: 25px 150px;
+    
+}
+.content1 img{
+    border-radius: 20px;
+}
+.content1{
+    position: relative;
+    width: 250px;
+    height: 250px;
+    line-height: 20px;
+}
+.content1 h2{
+    color: white;
+    position: absolute;
+    top: 100px;
+    left: 10px;
+    text-shadow: 1px 1px grey;
+    font-size: large;
+}
+.content1 h3{
+    font-size: 22px;
+    margin: 5px 10px;
+}
+.content1 p{
+    color: rgba(43, 42, 42, 0.911);
+    font-size: 19px;
+    margin-left: 10px;
+}
+.main5{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin: 5px 150px 0px;
+    padding-bottom: 80px;
+    row-gap: 15px;
+    column-gap: 15px;
+
+}
+.city{
+    border: 1px solid gray;
+    color: rgba(43, 42, 42, 0.911);
+    padding: 20px;
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    border-radius: 15px;
+}
+.seemore{
+    color: orangered;
+}
+#main6{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-around;
+    
+}
+.ft{
+    margin-top: 70px;
+    margin-bottom: 100px;
+    margin-right: 100px;
+    line-height: 40px;
+    font-weight: bold;
+    font-size: larger;
+    color: rgba(43, 42, 42, 0.911);
+}
+#ftig{
+    position: relative;
+}
+#ftig p{
+    position: absolute;
+    top: 100px;
+    left: 50px;
+}
+.ft h3{
+    color: black;
+}
+.ft a{
+    color: rgba(43, 42, 42, 0.911);
+}
+#main7{
+    background-color: aliceblue;
+    padding: 50px 100px;
+    display: flex;
+    font-size: 13px;
+}
+#fot{
+    display: flex;
+    column-gap: 20px;
+    margin-left: 25px;
+}
+#fot img{
+    border-radius: 15px;
+    transition-duration: 1s;
+}
+#ho{
+    margin-top: 23px;
+    color: rgba(43, 42, 42, 0.911);
+}
+#fot img:hover{
+    transform: scale(1.1);
+}
+#fthr{
+    margin: 0px 150px;
+    padding: 0px;
+}
